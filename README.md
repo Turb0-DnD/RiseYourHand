@@ -1,5 +1,7 @@
 # Raise Your Hand
 
+**English** · [Русский](README.ru.md)
+
 Raise Your Hand is a Foundry VTT 13 module that lets players signal that they want to speak. Hover over the **Raise Hand** hotbar macro, pick a request, and the module posts it to public chat with artwork and an optional sound.
 
 <img src="docs/images/raise-hand-hotbar-menu.png" alt="The Raise Hand macro with four request types in its hover menu" width="370">
