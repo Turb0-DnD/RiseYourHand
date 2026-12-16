@@ -1,0 +1,79 @@
+{
+  "RYH": {
+    "Settings": "Request settings",
+    "Configure": "Configure requests",
+    "General": "General settings",
+    "Personal": "Personal settings",
+    "Apply": "Apply and refresh macro",
+    "UnsavedTitle": "Unsaved changes",
+    "UnsavedMessage": "Apply your changes before closing the settings?",
+    "ApplyChanges": "Apply changes",
+    "DiscardChanges": "Close without saving",
+    "ContinueEditing": "Keep editing",
+    "Create": "Create a request type",
+    "Export": "Export settings",
+    "Import": "Import settings",
+    "Up": "Move up",
+    "Down": "Move down",
+    "Delete": "Delete",
+    "Name": "Name",
+    "Description": "Description",
+    "Icon": "Menu icon",
+    "Art": "Chat artwork",
+    "Sound": "Sound",
+    "NoPlayers": "There are no players in this world yet.",
+    "Player": "Player",
+    "NoTypes": "Add request types on the first tab.",
+    "PlayerArt": "Personal artwork",
+    "PlayerSound": "Personal sound",
+    "Reset": "Reset to default",
+    "ResetHint": "Reset artwork and sound to default",
+    "Untitled": "Untitled",
+    "Saved": "Settings saved. The Raise Hand menu is up to date.",
+    "Choose": "Browse",
+    "ChooseFile": "Browse files · {label}",
+    "ExportLocation": "Choose where to save requests",
+    "ExportTitle": "Save request preset",
+    "Filename": "Filename",
+    "SaveJson": "Save JSON",
+    "InvalidFolder": "Choose a folder in Foundry's user data.",
+    "InvalidFilename": "Enter a valid filename without path separators.",
+    "Exists": "A file with that name already exists. Choose another name.",
+    "ExportFailed": "Could not save the request preset to Foundry storage.",
+    "Exported": "Export saved to {path}",
+    "SelectJson": "Select a Raise Your Hand JSON preset.",
+    "ReadFailed": "Could not read the file ({status}).",
+    "Imported": "Preset loaded. Click “Apply and refresh macro” to replace the current request list.",
+    "Menu": "Request types",
+    "MacroHint": "Raise Hand · Choose a request",
+    "MacroError": "Could not create the Raise Hand macro. See the console for details.",
+    "SendError": "Could not send the request.",
+    "Toggle": "Collapse or expand the request",
+    "RequiredPath": "Enter a file path for “{label}”.",
+    "InvalidPath": "Invalid file path for “{label}”.",
+    "InvalidAudio": "Choose a supported audio file for “{label}”.",
+    "RequiredName": "Each request type needs a name.",
+    "InvalidDescription": "The request description must be text.",
+    "InvalidJson": "The file does not contain valid JSON.",
+    "InvalidPreset": "Unsupported file format. Use a Raise Your Hand export.",
+    "InvalidType": "Request #{number}. {message}",
+    "Defaults": {
+      "ordinary": {
+        "name": "Request to Speak",
+        "description": "I’d like to speak after the current discussion."
+      },
+      "urgent": {
+        "name": "Urgent Request",
+        "description": "I need to speak right away."
+      },
+      "out-of-game": {
+        "name": "Above the Table",
+        "description": "Can we talk out of character for a moment?"
+      },
+      "in-game": {
+        "name": "Back to the Game",
+        "description": "Let’s get back in character."
+      }
+    }
+  }
+}

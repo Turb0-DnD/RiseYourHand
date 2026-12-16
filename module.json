@@ -1,0 +1,15 @@
+{
+  "id": "raise-your-hand",
+  "title": "Raise Your Hand",
+  "description": "Configurable player requests with public chat messages and per-player artwork.",
+  "version": "0.2.36",
+  "persistentStorage": true,
+  "flags": { "canUpload": true },
+  "compatibility": { "minimum": "13", "maximum": "13" },
+  "esmodules": ["scripts/main.mjs"],
+  "styles": ["styles.css"],
+  "languages": [
+    { "lang": "en", "name": "English", "path": "lang/en.json" },
+    { "lang": "ru", "name": "Русский", "path": "lang/ru.json" }
+  ]
+}
