@@ -24,15 +24,20 @@ The module includes four ready-to-use requests: **Request to Speak**, **Urgent R
    ```
 
 3. Open your world and enable **Raise Your Hand** under **Manage Modules**.
-4. Enter the world as GM. The module creates **Raise Hand** in the Macros directory. Each player can drag it to any hotbar slot.
 
-## Use the macro
+## Add Raise Hand to your hotbar
 
-Hover over **Raise Hand** to open the request menu. Hover over a request to read its description, then click the request to post it to public chat. Everyone at the table can see the card. The GM can then hand over the floor when appropriate.
+1. **GM:** Enter the world with the module enabled. Foundry creates the **Raise Hand** macro in that world’s **Macros** directory.
+2. **Each player:** Click the **Macros** tab (the **</>** icon in the sidebar), find **Raise Hand**, and drag it to a free numbered slot on the hotbar at the bottom of the screen.
+3. **Hover over the hotbar slot** to open the menu. Hover over a request to read its description, then click the request to post it to public chat. Everyone at the table can see the card, and the GM can hand over the floor when appropriate.
+
+<img src="docs/images/raise-hand-macros-directory.png" alt="The Macros sidebar tab with Raise Hand ready to drag into a hotbar slot" width="460">
 
 ## Configure request types
 
-As GM, open **Game Settings → Configure Settings → Raise Your Hand → Configure requests**. In **General settings**, choose **Create a request type** or edit an existing entry. Use the up and down arrows to set the menu order. Click **Apply and refresh macro** to save changes for the world and update the menu.
+As GM, open **Game Settings → Configure Settings → Raise Your Hand → Configure requests**. In **General settings**, choose **Create a request type** or edit an existing entry. Use the up and down arrows to set the menu order.
+
+Click **Apply and refresh macro** to save changes for the world. Players see the updated request list the next time they hover over **Raise Hand** in the slot they already set up.
 
 ![General settings with the request name, description, menu icon, chat artwork, and sound fields](docs/images/general-request-settings.png)
 
